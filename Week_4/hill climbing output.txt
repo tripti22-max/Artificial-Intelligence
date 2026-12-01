@@ -1,0 +1,148 @@
+Initial State: [1, 1, 1, 1]
+
+Current State: [1, 1, 1, 1]
+Current Cost: 6
+
+Neighbor States and Costs:
+[2, 1, 1, 1] -> Cost: 4
+[3, 1, 1, 1] -> Cost: 4
+[4, 1, 1, 1] -> Cost: 4
+[1, 2, 1, 1] -> Cost: 5
+[1, 3, 1, 1] -> Cost: 4
+[1, 4, 1, 1] -> Cost: 3
+[1, 1, 2, 1] -> Cost: 5
+[1, 1, 3, 1] -> Cost: 4
+[1, 1, 4, 1] -> Cost: 3
+[1, 1, 1, 2] -> Cost: 4
+[1, 1, 1, 3] -> Cost: 4
+[1, 1, 1, 4] -> Cost: 4
+
+Best Neighbor: [1, 4, 1, 1]
+Best Cost: 3
+
+Current State: [1, 4, 1, 1]
+Current Cost: 3
+
+Neighbor States and Costs:
+[2, 4, 1, 1] -> Cost: 1
+[3, 4, 1, 1] -> Cost: 3
+[4, 4, 1, 1] -> Cost: 3
+[1, 1, 1, 1] -> Cost: 6
+[1, 2, 1, 1] -> Cost: 5
+[1, 3, 1, 1] -> Cost: 4
+[1, 4, 2, 1] -> Cost: 2
+[1, 4, 3, 1] -> Cost: 3
+[1, 4, 4, 1] -> Cost: 2
+[1, 4, 1, 2] -> Cost: 3
+[1, 4, 1, 3] -> Cost: 1
+[1, 4, 1, 4] -> Cost: 3
+
+Best Neighbor: [2, 4, 1, 1]
+Best Cost: 1
+
+Current State: [2, 4, 1, 1]
+Current Cost: 1
+
+Neighbor States and Costs:
+[1, 4, 1, 1] -> Cost: 3
+[3, 4, 1, 1] -> Cost: 3
+[4, 4, 1, 1] -> Cost: 3
+[2, 1, 1, 1] -> Cost: 4
+[2, 2, 1, 1] -> Cost: 3
+[2, 3, 1, 1] -> Cost: 3
+[2, 4, 2, 1] -> Cost: 2
+[2, 4, 3, 1] -> Cost: 1
+[2, 4, 4, 1] -> Cost: 2
+[2, 4, 1, 2] -> Cost: 3
+[2, 4, 1, 3] -> Cost: 0
+[2, 4, 1, 4] -> Cost: 1
+
+Best Neighbor: [2, 4, 1, 3]
+Best Cost: 0
+
+Current State: [2, 4, 1, 3]
+Current Cost: 0
+
+Goal State Reached!
+
+Final Solution: [2, 4, 1, 3]
+
+Final Chessboard:
+ .  .  Q  . 
+ Q  .  .  . 
+ .  .  .  Q 
+ .  Q  .  . 
+Initial State: [1, 1, 1, 1]
+
+Current State: [1, 1, 1, 1]
+Current Cost: 6
+
+Neighbor States and Costs:
+[2, 1, 1, 1] -> Cost: 4
+[3, 1, 1, 1] -> Cost: 4
+[4, 1, 1, 1] -> Cost: 4
+[1, 2, 1, 1] -> Cost: 5
+[1, 3, 1, 1] -> Cost: 4
+[1, 4, 1, 1] -> Cost: 3
+[1, 1, 2, 1] -> Cost: 5
+[1, 1, 3, 1] -> Cost: 4
+[1, 1, 4, 1] -> Cost: 3
+[1, 1, 1, 2] -> Cost: 4
+[1, 1, 1, 3] -> Cost: 4
+[1, 1, 1, 4] -> Cost: 4
+
+Best Neighbor: [1, 4, 1, 1]
+Best Cost: 3
+
+Current State: [1, 4, 1, 1]
+Current Cost: 3
+
+Neighbor States and Costs:
+[2, 4, 1, 1] -> Cost: 1
+[3, 4, 1, 1] -> Cost: 3
+[4, 4, 1, 1] -> Cost: 3
+[1, 1, 1, 1] -> Cost: 6
+[1, 2, 1, 1] -> Cost: 5
+[1, 3, 1, 1] -> Cost: 4
+[1, 4, 2, 1] -> Cost: 2
+[1, 4, 3, 1] -> Cost: 3
+[1, 4, 4, 1] -> Cost: 2
+[1, 4, 1, 2] -> Cost: 3
+[1, 4, 1, 3] -> Cost: 1
+[1, 4, 1, 4] -> Cost: 3
+
+Best Neighbor: [2, 4, 1, 1]
+Best Cost: 1
+
+Current State: [2, 4, 1, 1]
+Current Cost: 1
+
+Neighbor States and Costs:
+[1, 4, 1, 1] -> Cost: 3
+[3, 4, 1, 1] -> Cost: 3
+[4, 4, 1, 1] -> Cost: 3
+[2, 1, 1, 1] -> Cost: 4
+[2, 2, 1, 1] -> Cost: 3
+[2, 3, 1, 1] -> Cost: 3
+[2, 4, 2, 1] -> Cost: 2
+[2, 4, 3, 1] -> Cost: 1
+[2, 4, 4, 1] -> Cost: 2
+[2, 4, 1, 2] -> Cost: 3
+[2, 4, 1, 3] -> Cost: 0
+[2, 4, 1, 4] -> Cost: 1
+
+Best Neighbor: [2, 4, 1, 3]
+Best Cost: 0
+
+Current State: [2, 4, 1, 3]
+Current Cost: 0
+
+Goal State Reached!
+
+Final Solution: [2, 4, 1, 3]
+
+Final Chessboard:
+ .  .  Q  . 
+ Q  .  .  . 
+ .  .  .  Q 
+ .  Q  .  . 
