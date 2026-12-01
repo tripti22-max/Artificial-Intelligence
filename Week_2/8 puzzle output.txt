@@ -1,0 +1,86 @@
+================================
+       8 PUZZLE PROBLEM
+================================
+
+Initial State:
+2 8 3
+1 6 4
+7 _ 5
+
+Goal State:
+1 2 3
+8 _ 4
+7 6 5
+
+
+CASE 1: MISPLACED TILES
+------------------------
+Solution Found!
+Total Moves: 5
+Step 0
+2 8 3
+1 6 4
+7 _ 5
+
+Step 1
+2 8 3
+1 _ 4
+7 6 5
+
+Step 2
+2 _ 3
+1 8 4
+7 6 5
+
+Step 3
+_ 2 3
+1 8 4
+7 6 5
+
+Step 4
+1 2 3
+_ 8 4
+7 6 5
+
+Step 5
+1 2 3
+8 _ 4
+7 6 5
+
+
+CASE 2: MANHATTAN DISTANCE
+---------------------------
+Solution Found!
+Total Moves: 5
+Step 0
+2 8 3
+1 6 4
+7 _ 5
+
+Step 1
+2 8 3
+1 _ 4
+7 6 5
+
+Step 2
+2 _ 3
+1 8 4
+7 6 5
+
+Step 3
+_ 2 3
+1 8 4
+7 6 5
+
+Step 4
+1 2 3
+_ 8 4
+7 6 5
+
+Step 5
+1 2 3
+8 _ 4
+7 6 5
+
+1WA24CS316 TRIPTI KUMARI
+PS C:\Users\tript\OneDrive\Pictures\Desktop\tripti_kumari_1WA24CS316_AI> 
