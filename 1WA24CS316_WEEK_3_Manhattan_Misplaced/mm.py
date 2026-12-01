@@ -1,6 +1,6 @@
 import heapq
 
-# Initial and Goal states
+
 initial = (
     (2, 8, 3),
     (1, 6, 4),
@@ -14,7 +14,7 @@ goal = (
 )
 
 
-# Heuristic 1: Number of misplaced tiles
+
 def misplaced_tiles(state):
     count = 0
 
@@ -26,7 +26,7 @@ def misplaced_tiles(state):
     return count
 
 
-# Heuristic 2: Manhattan Distance
+
 def manhattan_distance(state):
     distance = 0
 
@@ -43,8 +43,6 @@ def manhattan_distance(state):
 
     return distance
 
-
-# Generate possible moves
 def get_neighbors(state):
     neighbors = []
 
@@ -55,7 +53,7 @@ def get_neighbors(state):
                 blank_i = i
                 blank_j = j
 
-    # Possible movements: up, down, left, right
+    
     moves = [
         (-1, 0),
         (1, 0),
@@ -69,14 +67,14 @@ def get_neighbors(state):
 
         if 0 <= new_i < 3 and 0 <= new_j < 3:
 
-            # Convert tuple to list
+            
             new_state = [list(row) for row in state]
 
-            # Swap blank with adjacent tile
+            
             new_state[blank_i][blank_j], new_state[new_i][new_j] = \
                 new_state[new_i][new_j], new_state[blank_i][blank_j]
 
-            # Convert back to tuple
+            
             new_state = tuple(tuple(row) for row in new_state)
 
             neighbors.append(new_state)
@@ -84,18 +82,17 @@ def get_neighbors(state):
     return neighbors
 
 
-# Print puzzle
+
 def print_state(state):
     for row in state:
         print(row)
     print()
 
 
-# A* Search
+
 def a_star(initial, goal, heuristic):
 
-    # Priority queue
-    # (f, g, state, path)
+    
     open_list = []
 
     g = 0
@@ -104,14 +101,14 @@ def a_star(initial, goal, heuristic):
 
     heapq.heappush(open_list, (f, g, initial, [initial]))
 
-    # Store best cost for each state
+    
     visited = {}
 
     while open_list:
 
         f, g, current, path = heapq.heappop(open_list)
 
-        # If goal is reached
+        
         if current == goal:
             return path
 
