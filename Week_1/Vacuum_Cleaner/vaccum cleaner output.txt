@@ -1,0 +1,29 @@
+ python -u "c:\Users\tript\OneDrive\Pictures\Desktop\tripti_kumari_1WA24CS316_AI\Vacuum Cleaner Agent.py"
+VACUUM CLEANER
+Enter status of Room A (Clean/Dirty): dirty
+Enter status of Room B (Clean/Dirty): dirty
+Enter initial vacuum location (A/B): a
+
+Initial Room A: Dirty
+Initial Room B: Dirty
+Initial Vacuum Location: Room A
+
+--- Simple Reflex Agent ---
+Vacuum is in Room A
+Room A is Dirty -> Suck
+Vacuum is in Room A
+Room A is Clean -> Move Right
+Vacuum is in Room B
+Room B is Dirty -> Suck
+Both rooms are Clean
+
+--- Goal Based Agent ---
+Vacuum is in Room A
+Room A is Dirty -> Suck
+Vacuum is in Room A
+Room A is Clean, Room B is Dirty -> Move Right
+Vacuum is in Room B
+Room B is Dirty -> Suck
+Goal Achieved: Both rooms are Clean
+1WA24CS316 TRIPTI KUMARI
+PS C:\Users\tript\OneDrive\Pictures\Desktop\tripti_kumari_1WA24CS316_AI> 
